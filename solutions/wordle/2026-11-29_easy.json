@@ -1,0 +1,15 @@
+{
+    "puzzle_id": 4903,
+    "ds": "2026-11-29",
+    "mode": "easy",
+    "solution": "peony",
+    "guesses": [
+        "tares",
+        "colin",
+        "geode",
+        "peony"
+    ],
+    "num_guesses": 4,
+    "solved": true,
+    "solve_time": "0:00:04.692"
+}

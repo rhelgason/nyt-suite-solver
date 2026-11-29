@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1380,
+    "ds": "2026-11-29",
+    "words": [
+        "MANTICORE",
+        "BURPEE",
+        "ZOOLOGIST",
+        "GRIFFIN",
+        "FARTHING",
+        "HILL",
+        "BELCHER",
+        "CRUNCH",
+        "MOUNTAIN CLIMBER",
+        "DISAPPOINT",
+        "CENT",
+        "BEAR CRAWL",
+        "SOU",
+        "DEMEANING",
+        "SIMPSON",
+        "PITTANCE"
+    ],
+    "categories": [
+        {
+            "title": "BODYWEIGHT EXERCISES",
+            "words": [
+                "BEAR CRAWL",
+                "BURPEE",
+                "CRUNCH",
+                "MOUNTAIN CLIMBER"
+            ]
+        },
+        {
+            "title": "WHIT",
+            "words": [
+                "CENT",
+                "FARTHING",
+                "PITTANCE",
+                "SOU"
+            ]
+        },
+        {
+            "title": "CARTOON FAMILY SURNAMES",
+            "words": [
+                "BELCHER",
+                "GRIFFIN",
+                "HILL",
+                "SIMPSON"
+            ]
+        },
+        {
+            "title": "ENDING IN WORDS FOR THE MAIN IDEA",
+            "words": [
+                "DEMEANING",
+                "DISAPPOINT",
+                "MANTICORE",
+                "ZOOLOGIST"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:06.589"
+}
