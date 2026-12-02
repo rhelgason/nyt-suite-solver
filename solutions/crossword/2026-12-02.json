@@ -1,0 +1,52 @@
+{
+    "puzzle_id": 24785,
+    "ds": "2026-12-02",
+    "width": 6,
+    "height": 5,
+    "solved": true,
+    "cells_correct": 24,
+    "cells_total": 24,
+    "grid": [
+        "# G E M # #",
+        "C U B I S M",
+        "A M I N U S",
+        "B B K I N G",
+        "# Y E S # #"
+    ],
+    "llm_answers": {
+        "A1": [
+            "GEM"
+        ],
+        "A4": [
+            "CUBISM"
+        ],
+        "A7": [
+            "AMINUS"
+        ],
+        "A8": [
+            "BBKING"
+        ],
+        "A9": [
+            "YES"
+        ],
+        "D1": [
+            "GUMBY"
+        ],
+        "D2": [
+            "EBIKE"
+        ],
+        "D3": [
+            "MINIS"
+        ],
+        "D4": [
+            "CAB"
+        ],
+        "D5": [
+            "SUN"
+        ],
+        "D6": [
+            "MSG"
+        ]
+    },
+    "solve_time": "0:00:07.577"
+}

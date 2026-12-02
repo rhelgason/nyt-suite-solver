@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1384,
+    "ds": "2026-12-02",
+    "words": [
+        "LOTION",
+        "BASKET",
+        "HOSE",
+        "AGAIN",
+        "BALLOON",
+        "PLOTZ",
+        "OVER",
+        "HAMMOCK",
+        "SHED",
+        "TRACTOR",
+        "BURNER",
+        "ANEW",
+        "PARCELLS",
+        "ONCE MORE",
+        "BIRDBATH",
+        "SANDBAGS"
+    ],
+    "categories": [
+        {
+            "title": "FROM THE TOP",
+            "words": [
+                "AGAIN",
+                "ANEW",
+                "ONCE MORE",
+                "OVER"
+            ]
+        },
+        {
+            "title": "THINGS SEEN IN A YARD",
+            "words": [
+                "BIRDBATH",
+                "HAMMOCK",
+                "HOSE",
+                "SHED"
+            ]
+        },
+        {
+            "title": "PARTS OF A HOT AIR BALLOON",
+            "words": [
+                "BALLOON",
+                "BASKET",
+                "BURNER",
+                "SANDBAGS"
+            ]
+        },
+        {
+            "title": "STARTING WITH PIECES OF LAND",
+            "words": [
+                "LOTION",
+                "PARCELLS",
+                "PLOTZ",
+                "TRACTOR"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:06.662"
+}
