@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1389,
+    "ds": "2026-12-03",
+    "words": [
+        "WASHINGTON",
+        "SCRAMBLE",
+        "SAW NOTHING",
+        "RAN MADLY",
+        "DOODLE",
+        "ANIME",
+        "EYE",
+        "FRY",
+        "PYRAMID",
+        "TAXES",
+        "DEVIL",
+        "PIT",
+        "CHOW",
+        "BOIL",
+        "EAGLE",
+        "LAB"
+    ],
+    "categories": [
+        {
+            "title": "WAYS TO PREPARE AN EGG",
+            "words": [
+                "BOIL",
+                "DEVIL",
+                "FRY",
+                "SCRAMBLE"
+            ]
+        },
+        {
+            "title": "KINDS OF DOGS, INFORMALLY",
+            "words": [
+                "CHOW",
+                "DOODLE",
+                "LAB",
+                "PIT"
+            ]
+        },
+        {
+            "title": "SEEN ON A U.S. DOLLAR BILL",
+            "words": [
+                "EAGLE",
+                "EYE",
+                "PYRAMID",
+                "WASHINGTON"
+            ]
+        },
+        {
+            "title": "STATE ANAGRAMS",
+            "words": [
+                "ANIME",
+                "RAN MADLY",
+                "SAW NOTHING",
+                "TAXES"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:06.802"
+}
