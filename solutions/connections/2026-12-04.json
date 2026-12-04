@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1386,
+    "ds": "2026-12-04",
+    "words": [
+        "THROWN",
+        "RANK",
+        "CAST",
+        "RATING",
+        "ORDER",
+        "LIEU",
+        "RIPE",
+        "CLASS",
+        "JAWN",
+        "FUNKY",
+        "FAMILY",
+        "RUNTIME",
+        "FOUL",
+        "SYNOPSIS",
+        "CANNES",
+        "KINGDOM"
+    ],
+    "categories": [
+        {
+            "title": "STINKY",
+            "words": [
+                "FOUL",
+                "FUNKY",
+                "RANK",
+                "RIPE"
+            ]
+        },
+        {
+            "title": "MOVIE LISTING INFO",
+            "words": [
+                "CAST",
+                "RATING",
+                "RUNTIME",
+                "SYNOPSIS"
+            ]
+        },
+        {
+            "title": "TAXONOMIC RANKS",
+            "words": [
+                "CLASS",
+                "FAMILY",
+                "KINGDOM",
+                "ORDER"
+            ]
+        },
+        {
+            "title": "HOMOPHONES OF SLANG FOR TOILET",
+            "words": [
+                "CANNES",
+                "JAWN",
+                "LIEU",
+                "THROWN"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:06.674"
+}

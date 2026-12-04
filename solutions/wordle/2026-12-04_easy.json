@@ -1,0 +1,15 @@
+{
+    "puzzle_id": 1883,
+    "ds": "2026-12-04",
+    "mode": "easy",
+    "solution": "fight",
+    "guesses": [
+        "tares",
+        "colin",
+        "wifty",
+        "fight"
+    ],
+    "num_guesses": 4,
+    "solved": true,
+    "solve_time": "0:00:02.564"
+}
