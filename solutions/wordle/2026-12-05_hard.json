@@ -1,0 +1,16 @@
+{
+    "puzzle_id": 711,
+    "ds": "2026-12-05",
+    "mode": "hard",
+    "solution": "cress",
+    "guesses": [
+        "tares",
+        "deers",
+        "brews",
+        "press",
+        "cress"
+    ],
+    "num_guesses": 5,
+    "solved": true,
+    "solve_time": "0:00:00.046"
+}
