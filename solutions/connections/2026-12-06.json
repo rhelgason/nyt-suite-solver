@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1390,
+    "ds": "2026-12-06",
+    "words": [
+        "TEAPOT",
+        "FIGHTER",
+        "LETTER",
+        "STAMP",
+        "ADDRESS",
+        "SIGNATURE",
+        "LEGAL",
+        "TABLOID",
+        "DISPATCH",
+        "WATER COOLER",
+        "CALLING CARD",
+        "SMARTS",
+        "GRAPEVINE",
+        "COMMUNICATION",
+        "HALLMARK",
+        "MISSIVE"
+    ],
+    "categories": [
+        {
+            "title": "WRITTEN MESSAGE",
+            "words": [
+                "COMMUNICATION",
+                "DISPATCH",
+                "LETTER",
+                "MISSIVE"
+            ]
+        },
+        {
+            "title": "IDENTIFYING TRAIT",
+            "words": [
+                "CALLING CARD",
+                "HALLMARK",
+                "SIGNATURE",
+                "STAMP"
+            ]
+        },
+        {
+            "title": "PLACES TO GET THE TEA",
+            "words": [
+                "GRAPEVINE",
+                "TABLOID",
+                "TEAPOT",
+                "WATER COOLER"
+            ]
+        },
+        {
+            "title": "STREET ___",
+            "words": [
+                "ADDRESS",
+                "FIGHTER",
+                "LEGAL",
+                "SMARTS"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:06.511"
+}

@@ -1,0 +1,14 @@
+{
+    "puzzle_id": 1940,
+    "ds": "2026-12-06",
+    "mode": "hard",
+    "solution": "rally",
+    "guesses": [
+        "tares",
+        "ranid",
+        "rally"
+    ],
+    "num_guesses": 3,
+    "solved": true,
+    "solve_time": "0:00:00.048"
+}
