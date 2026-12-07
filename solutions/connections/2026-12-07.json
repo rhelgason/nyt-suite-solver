@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1394,
+    "ds": "2026-12-07",
+    "words": [
+        "ION",
+        "LEAF",
+        "TRAFFIC",
+        "STEM",
+        "THUMB",
+        "CAP",
+        "ANTHER",
+        "SKIM",
+        "BUD",
+        "GILLS",
+        "FLIP",
+        "PILOT",
+        "UMA",
+        "UV",
+        "IGER",
+        "SPORES"
+    ],
+    "categories": [
+        {
+            "title": "RIFFLE (THROUGH)",
+            "words": [
+                "FLIP",
+                "LEAF",
+                "SKIM",
+                "THUMB"
+            ]
+        },
+        {
+            "title": "PARTS OF A MUSHROOM",
+            "words": [
+                "CAP",
+                "GILLS",
+                "SPORES",
+                "STEM"
+            ]
+        },
+        {
+            "title": "___ LIGHT",
+            "words": [
+                "BUD",
+                "PILOT",
+                "TRAFFIC",
+                "UV"
+            ]
+        },
+        {
+            "title": "BIG CATS MINUS FIRST LETTER",
+            "words": [
+                "ANTHER",
+                "IGER",
+                "ION",
+                "UMA"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:06.712"
+}

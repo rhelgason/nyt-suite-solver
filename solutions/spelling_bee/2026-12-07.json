@@ -1,0 +1,64 @@
+{
+    "puzzle_id": 23572,
+    "ds": "2026-12-07",
+    "center": "y",
+    "letters": [
+        "m",
+        "o",
+        "a",
+        "n",
+        "x",
+        "t",
+        "y"
+    ],
+    "pangrams": [
+        "taxonomy"
+    ],
+    "valid_answers": [
+        "natty",
+        "tony",
+        "monotony",
+        "moony",
+        "anatomy",
+        "mayo",
+        "onyx",
+        "antonymy",
+        "mommy",
+        "many",
+        "nanny",
+        "annoy",
+        "taxonomy",
+        "tatty",
+        "antonym",
+        "myna"
+    ],
+    "invalid_answers": [
+        "ataxy",
+        "tannoy",
+        "toyo",
+        "toyon",
+        "anomy",
+        "atomy",
+        "mayan",
+        "myomata",
+        "maya",
+        "tammy",
+        "tommy",
+        "myxoma",
+        "myxomata",
+        "anonym",
+        "myoma",
+        "anyon",
+        "mammy",
+        "atony",
+        "mony"
+    ],
+    "missed_answers": [
+        "oaty",
+        "mononym"
+    ],
+    "solve_time": "0:00:00.064",
+    "score": 47,
+    "percentage": 90.38461538461539,
+    "rank": "GENIUS"
+}
