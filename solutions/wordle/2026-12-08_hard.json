@@ -1,0 +1,15 @@
+{
+    "puzzle_id": 1521,
+    "ds": "2026-12-08",
+    "mode": "hard",
+    "solution": "smoky",
+    "guesses": [
+        "tares",
+        "spoil",
+        "shook",
+        "smoky"
+    ],
+    "num_guesses": 4,
+    "solved": true,
+    "solve_time": "0:00:00.097"
+}

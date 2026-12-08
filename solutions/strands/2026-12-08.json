@@ -1,0 +1,20 @@
+{
+    "puzzle_id": 1214,
+    "ds": "2026-12-08",
+    "clue": "Working out the kinks",
+    "theme_words": [
+        "bendy",
+        "flexible",
+        "fluid",
+        "limber",
+        "pliant",
+        "supple"
+    ],
+    "spangram": "stretchgoals",
+    "solved": false,
+    "theme_words_found": 3,
+    "theme_words_total": 6,
+    "candidates": 5692,
+    "truncated": true,
+    "solve_time": "0:01:00.847"
+}

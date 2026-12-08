@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1391,
+    "ds": "2026-12-08",
+    "words": [
+        "CRANE",
+        "CUPID",
+        "CALCULATOR",
+        "PLATEAU",
+        "GRIND",
+        "ELEVATOR",
+        "STRAIN",
+        "FORKLIFT",
+        "MEASURE",
+        "REACH",
+        "SPOONERISM",
+        "TELEPHONE",
+        "ATM",
+        "BREW",
+        "STRETCH",
+        "POUR"
+    ],
+    "categories": [
+        {
+            "title": "EXTEND WITH EFFORT",
+            "words": [
+                "CRANE",
+                "REACH",
+                "STRAIN",
+                "STRETCH"
+            ]
+        },
+        {
+            "title": "THINGS WITH NUMBERED BUTTONS",
+            "words": [
+                "ATM",
+                "CALCULATOR",
+                "ELEVATOR",
+                "TELEPHONE"
+            ]
+        },
+        {
+            "title": "COFFEE-MAKING VERBS",
+            "words": [
+                "BREW",
+                "GRIND",
+                "MEASURE",
+                "POUR"
+            ]
+        },
+        {
+            "title": "STARTING WITH TABLEWARE",
+            "words": [
+                "CUPID",
+                "FORKLIFT",
+                "PLATEAU",
+                "SPOONERISM"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:07.277"
+}
