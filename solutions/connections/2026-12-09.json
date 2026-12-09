@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1399,
+    "ds": "2026-12-09",
+    "words": [
+        "GANDER",
+        "STRING",
+        "SCALES",
+        "FINS",
+        "BULL",
+        "GOOSE",
+        "MASK",
+        "BILLY",
+        "RAM",
+        "TANK",
+        "LOOK",
+        "PUTTY",
+        "PEEP",
+        "LION",
+        "REGULATOR",
+        "GLANCE"
+    ],
+    "categories": [
+        {
+            "title": "GLIMPSE",
+            "words": [
+                "GANDER",
+                "GLANCE",
+                "LOOK",
+                "PEEP"
+            ]
+        },
+        {
+            "title": "SCUBA GEAR",
+            "words": [
+                "FINS",
+                "MASK",
+                "REGULATOR",
+                "TANK"
+            ]
+        },
+        {
+            "title": "ZODIAC SYMBOLS",
+            "words": [
+                "BULL",
+                "LION",
+                "RAM",
+                "SCALES"
+            ]
+        },
+        {
+            "title": "SILLY ___",
+            "words": [
+                "BILLY",
+                "GOOSE",
+                "PUTTY",
+                "STRING"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:06.649"
+}
