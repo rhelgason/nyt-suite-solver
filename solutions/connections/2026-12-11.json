@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1402,
+    "ds": "2026-12-11",
+    "words": [
+        "DELICATE",
+        "DOTTED",
+        "GINGER",
+        "COUNT",
+        "GROSS",
+        "GENT",
+        "PATENT",
+        "WHOLE",
+        "LORD",
+        "MARKED",
+        "CAUTIOUS",
+        "HALF",
+        "EIGHTH",
+        "DUKE",
+        "OBVIOUS",
+        "EARL"
+    ],
+    "categories": [
+        {
+            "title": "NOBLE TITLES",
+            "words": [
+                "COUNT",
+                "DUKE",
+                "EARL",
+                "LORD"
+            ]
+        },
+        {
+            "title": "WORDS USED TO DESCRIBE MUSICAL NOTE LENGTHS",
+            "words": [
+                "DOTTED",
+                "EIGHTH",
+                "HALF",
+                "WHOLE"
+            ]
+        },
+        {
+            "title": "CONSPICUOUS",
+            "words": [
+                "GROSS",
+                "MARKED",
+                "OBVIOUS",
+                "PATENT"
+            ]
+        },
+        {
+            "title": "SYNONYMS FOR \"CAREFULLY,\" MINUS \"LY\"",
+            "words": [
+                "CAUTIOUS",
+                "DELICATE",
+                "GENT",
+                "GINGER"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:06.564"
+}

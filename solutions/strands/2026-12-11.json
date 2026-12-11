@@ -1,0 +1,20 @@
+{
+    "puzzle_id": 1217,
+    "ds": "2026-12-11",
+    "clue": "Grape expectations ...",
+    "theme_words": [
+        "juicy",
+        "plump",
+        "round",
+        "seedless",
+        "smooth",
+        "sweet"
+    ],
+    "spangram": "fruitofthevine",
+    "solved": false,
+    "theme_words_found": 4,
+    "theme_words_total": 6,
+    "candidates": 11195,
+    "truncated": true,
+    "solve_time": "0:01:00.629"
+}
