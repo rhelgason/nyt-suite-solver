@@ -1,0 +1,41 @@
+{
+    "puzzle_id": 2929,
+    "ds": "2026-12-12",
+    "sides": [
+        [
+            "n",
+            "h",
+            "d"
+        ],
+        [
+            "w",
+            "f",
+            "r"
+        ],
+        [
+            "s",
+            "p",
+            "o"
+        ],
+        [
+            "i",
+            "y",
+            "g"
+        ]
+    ],
+    "valid_answers": [
+        [
+            "gryphons",
+            "swordfish"
+        ],
+        [
+            "swordfish",
+            "hyping"
+        ]
+    ],
+    "invalid_answers": [],
+    "num_valid_answers": 2,
+    "num_invalid_answers": 0,
+    "shortest_answer_length": 2,
+    "solve_time": "0:00:00.108"
+}
