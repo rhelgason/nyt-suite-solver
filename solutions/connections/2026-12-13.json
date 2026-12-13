@@ -57,9 +57,54 @@
             ]
         }
     ],
-    "solved": false,
-    "groups_found": 0,
+    "solved": true,
+    "groups_found": 4,
     "mistakes": 0,
-    "guesses": [],
-    "solve_time": "0:00:06.508"
+    "guesses": [
+        {
+            "guess": [
+                "CHEERIO",
+                "LATER",
+                "PEACE",
+                "TOODLES"
+            ],
+            "result": "correct",
+            "group": "\"BYE!\"",
+            "connection": "Informal ways to say goodbye"
+        },
+        {
+            "guess": [
+                "NIGHT VISION",
+                "SAFETY",
+                "SKI",
+                "SWIMMING"
+            ],
+            "result": "correct",
+            "group": "KINDS OF GOGGLES",
+            "connection": "Types of goggles"
+        },
+        {
+            "guess": [
+                "BEER",
+                "BUBBLE BATH",
+                "CAPPUCCINO",
+                "WHITECAP"
+            ],
+            "result": "correct",
+            "group": "THINGS WITH FOAMY TOPS",
+            "connection": "Things associated with foam"
+        },
+        {
+            "guess": [
+                "COVER",
+                "DISGUISE",
+                "FRONT",
+                "SCREEN"
+            ],
+            "result": "correct",
+            "group": "FACADE",
+            "connection": ""
+        }
+    ],
+    "solve_time": "0:00:03.805"
 }

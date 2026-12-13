@@ -1,194 +1,74 @@
 {
-    "puzzle_id": 2930,
+    "puzzle_id": 2931,
     "ds": "2026-12-13",
     "sides": [
         [
-            "r",
-            "h",
-            "i"
-        ],
-        [
             "e",
-            "m",
-            "u"
-        ],
-        [
             "t",
-            "c",
-            "q"
+            "b"
         ],
         [
-            "p",
-            "o",
-            "s"
+            "i",
+            "l",
+            "m"
+        ],
+        [
+            "r",
+            "v",
+            "p"
+        ],
+        [
+            "c",
+            "a",
+            "u"
         ]
     ],
     "valid_answers": [
         [
-            "chomp",
-            "perquisite"
+            "crumple",
+            "evitable"
         ],
         [
-            "chomp",
-            "perquisites"
+            "eruptive",
+            "emblematic"
         ],
         [
-            "chomp",
-            "prerequisite"
+            "lumbar",
+            "receptive"
         ],
         [
-            "chomp",
-            "prerequisites"
+            "perceivable",
+            "electrum"
         ],
         [
-            "competitors",
-            "squish"
+            "perceivable",
+            "emulative"
         ],
         [
-            "competitors",
-            "squishes"
+            "perceptible",
+            "emulative"
         ],
         [
-            "computers",
-            "squish"
+            "trump",
+            "perceivable"
         ],
         [
-            "computers",
-            "squishes"
-        ],
-        [
-            "microcomputers",
-            "squish"
-        ],
-        [
-            "microcomputers",
-            "squishes"
-        ],
-        [
-            "mouthpieces",
-            "sequitur"
-        ],
-        [
-            "perquisites",
-            "schmo"
-        ],
-        [
-            "perquisites",
-            "schmoes"
-        ],
-        [
-            "prerequisites",
-            "schmo"
-        ],
-        [
-            "prerequisites",
-            "schmoes"
-        ],
-        [
-            "quiches",
-            "stepmother"
-        ],
-        [
-            "quiches",
-            "stepmothers"
-        ],
-        [
-            "quiches",
-            "stomper"
-        ],
-        [
-            "quiches",
-            "stompers"
-        ],
-        [
-            "quiches",
-            "supercomputer"
-        ],
-        [
-            "quiches",
-            "supercomputers"
-        ],
-        [
-            "squishes",
-            "supercomputer"
-        ],
-        [
-            "squishes",
-            "supercomputers"
-        ],
-        [
-            "supercomputers",
-            "squish"
-        ],
-        [
-            "supercomputers",
-            "squishes"
+            "vituperative",
+            "emblematic"
         ]
     ],
     "invalid_answers": [
         [
-            "mouthpieces",
-            "sequiturs"
+            "bravure",
+            "eclamptic"
         ],
         [
-            "perquisite",
-            "echoism"
-        ],
-        [
-            "perquisite",
-            "echoisms"
-        ],
-        [
-            "perquisites",
-            "schmoe"
-        ],
-        [
-            "prerequisite",
-            "echoism"
-        ],
-        [
-            "prerequisite",
-            "echoisms"
-        ],
-        [
-            "prerequisites",
-            "schmoe"
-        ],
-        [
-            "promiscuities",
-            "squish"
-        ],
-        [
-            "promiscuities",
-            "squishes"
-        ],
-        [
-            "quietest",
-            "thermoreceptor"
-        ],
-        [
-            "quietist",
-            "thermoreceptor"
-        ],
-        [
-            "thermoreceptor",
-            "requisite"
-        ],
-        [
-            "thermoreceptor",
-            "requisites"
-        ],
-        [
-            "thermoreceptor",
-            "requiters"
-        ],
-        [
-            "thermoreceptor",
-            "requites"
+            "plumbable",
+            "erective"
         ]
     ],
-    "num_valid_answers": 25,
-    "num_invalid_answers": 15,
+    "num_valid_answers": 8,
+    "num_invalid_answers": 2,
     "shortest_answer_length": 2,
-    "solve_time": "0:00:00.832"
+    "solve_time": "0:00:00.342"
 }
