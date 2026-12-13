@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1397,
+    "ds": "2026-12-13",
+    "words": [
+        "SAFETY",
+        "SCREEN",
+        "CHEERIO",
+        "BEER",
+        "BUBBLE BATH",
+        "PEACE",
+        "SWIMMING",
+        "WHITECAP",
+        "COVER",
+        "LATER",
+        "SKI",
+        "CAPPUCCINO",
+        "DISGUISE",
+        "NIGHT VISION",
+        "FRONT",
+        "TOODLES"
+    ],
+    "categories": [
+        {
+            "title": "\"BYE!\"",
+            "words": [
+                "CHEERIO",
+                "LATER",
+                "PEACE",
+                "TOODLES"
+            ]
+        },
+        {
+            "title": "FACADE",
+            "words": [
+                "COVER",
+                "DISGUISE",
+                "FRONT",
+                "SCREEN"
+            ]
+        },
+        {
+            "title": "THINGS WITH FOAMY TOPS",
+            "words": [
+                "BEER",
+                "BUBBLE BATH",
+                "CAPPUCCINO",
+                "WHITECAP"
+            ]
+        },
+        {
+            "title": "KINDS OF GOGGLES",
+            "words": [
+                "NIGHT VISION",
+                "SAFETY",
+                "SKI",
+                "SWIMMING"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:06.508"
+}

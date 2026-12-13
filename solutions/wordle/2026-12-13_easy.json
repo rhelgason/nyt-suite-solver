@@ -1,0 +1,15 @@
+{
+    "puzzle_id": 5167,
+    "ds": "2026-12-13",
+    "mode": "easy",
+    "solution": "remap",
+    "guesses": [
+        "tares",
+        "craal",
+        "bendy",
+        "remap"
+    ],
+    "num_guesses": 4,
+    "solved": true,
+    "solve_time": "0:00:01.373"
+}

@@ -1,0 +1,19 @@
+{
+    "puzzle_id": 1223,
+    "ds": "2026-12-13",
+    "clue": "How thoughtless",
+    "theme_words": [
+        "anemone",
+        "bacterium",
+        "jellyfish",
+        "mummy",
+        "snail"
+    ],
+    "spangram": "itsanobrainer",
+    "solved": true,
+    "theme_words_found": 5,
+    "theme_words_total": 5,
+    "candidates": 3612,
+    "truncated": false,
+    "solve_time": "0:00:05.860"
+}
