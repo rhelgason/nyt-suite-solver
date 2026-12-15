@@ -1,0 +1,78 @@
+{
+    "puzzle_id": 2932,
+    "ds": "2026-12-15",
+    "sides": [
+        [
+            "a",
+            "l",
+            "u"
+        ],
+        [
+            "t",
+            "i",
+            "b"
+        ],
+        [
+            "e",
+            "r",
+            "o"
+        ],
+        [
+            "c",
+            "m",
+            "x"
+        ]
+    ],
+    "valid_answers": [
+        [
+            "electrum",
+            "mailbox"
+        ],
+        [
+            "metabolic",
+            "crux"
+        ],
+        [
+            "moue",
+            "extricable"
+        ],
+        [
+            "outcome",
+            "extricable"
+        ],
+        [
+            "toxaemic",
+            "crumble"
+        ],
+        [
+            "toxaemic",
+            "curable"
+        ],
+        [
+            "toxemic",
+            "curable"
+        ]
+    ],
+    "invalid_answers": [
+        [
+            "embolic",
+            "curatrix"
+        ],
+        [
+            "metabolic",
+            "curatrix"
+        ],
+        [
+            "toxaemic",
+            "curbable"
+        ],
+        [
+            "toxemic",
+            "curbable"
+        ]
+    ],
+    "num_valid_answers": 7,
+    "num_invalid_answers": 4,
+    "shortest_answer_length": 2,
+    "solve_time": "0:00:00.215"
+}

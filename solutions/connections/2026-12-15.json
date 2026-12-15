@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1401,
+    "ds": "2026-12-15",
+    "words": [
+        "WHISK",
+        "WATER",
+        "WHIP",
+        "CREAM",
+        "BEAT",
+        "METAL",
+        "RIDE",
+        "BIRDCAGE",
+        "SLINKY",
+        "METER",
+        "HITTER",
+        "AUTO",
+        "RHYTHM",
+        "BRACES",
+        "WHEELS",
+        "TEMPO"
+    ],
+    "categories": [
+        {
+            "title": "ASPECTS OF MUSICAL TIMING",
+            "words": [
+                "BEAT",
+                "METER",
+                "RHYTHM",
+                "TEMPO"
+            ]
+        },
+        {
+            "title": "THINGS MADE WITH WIRE",
+            "words": [
+                "BIRDCAGE",
+                "BRACES",
+                "SLINKY",
+                "WHISK"
+            ]
+        },
+        {
+            "title": "SLANG FOR CAR",
+            "words": [
+                "AUTO",
+                "RIDE",
+                "WHEELS",
+                "WHIP"
+            ]
+        },
+        {
+            "title": "HEAVY ___",
+            "words": [
+                "CREAM",
+                "HITTER",
+                "METAL",
+                "WATER"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:06.622"
+}
