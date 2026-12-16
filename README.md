@@ -10,18 +10,18 @@ also be used interactively or headlessly.
 <!-- STATS:START -->
 ## Lifetime results
 
-_Auto-generated from `solutions/` · **5368** puzzles solved across 7 games (through 2026-12-15)._
+_Auto-generated from `solutions/` · **5376** puzzles solved across 7 games (through 2026-12-16)._
 
 <div align="center">
 <table>
 <tr><th>Game</th><th>Puzzles</th><th>Avg score</th><th>p90 runtime</th></tr>
 <tr><td>Spelling Bee</td><td>148</td><td>97.4%</td><td>106 ms</td></tr>
-<tr><td>Letter Boxed</td><td>144</td><td>2.2 words</td><td>2.29 s</td></tr>
-<tr><td>Sudoku</td><td>432</td><td>100%</td><td>0.30 ms</td></tr>
-<tr><td>Wordle (easy)</td><td>2002</td><td>3.8 guesses</td><td>6.31 s</td></tr>
-<tr><td>Wordle (hard)</td><td>2002</td><td>3.9 guesses</td><td>336 ms</td></tr>
-<tr><td>Strands</td><td>331</td><td>75% words</td><td>65.31 s</td></tr>
-<tr><td>Connections</td><td>173</td><td>10%</td><td>7.18 s</td></tr>
+<tr><td>Letter Boxed</td><td>145</td><td>2.2 words</td><td>2.29 s</td></tr>
+<tr><td>Sudoku</td><td>435</td><td>100%</td><td>0.30 ms</td></tr>
+<tr><td>Wordle (easy)</td><td>2003</td><td>3.8 guesses</td><td>6.31 s</td></tr>
+<tr><td>Wordle (hard)</td><td>2003</td><td>3.9 guesses</td><td>336 ms</td></tr>
+<tr><td>Strands</td><td>332</td><td>75% words</td><td>65.31 s</td></tr>
+<tr><td>Connections</td><td>174</td><td>10%</td><td>7.18 s</td></tr>
 <tr><td>Mini Crossword</td><td>136</td><td>34% cells</td><td>10.12 s</td></tr>
 </table>
 </div>

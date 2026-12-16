@@ -1,0 +1,19 @@
+{
+    "puzzle_id": 1226,
+    "ds": "2026-12-16",
+    "clue": "Door-to-door delivery",
+    "theme_words": [
+        "flyer",
+        "letter",
+        "magazine",
+        "pennysaver",
+        "postcard"
+    ],
+    "spangram": "mailcarrier",
+    "solved": false,
+    "theme_words_found": 3,
+    "theme_words_total": 5,
+    "candidates": 15252,
+    "truncated": true,
+    "solve_time": "0:01:05.162"
+}

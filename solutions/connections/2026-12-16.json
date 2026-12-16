@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1409,
+    "ds": "2026-12-16",
+    "words": [
+        "WAYNE'S",
+        "WORLD",
+        "PARTY",
+        "TIME",
+        "GALAXY",
+        "VARIETY",
+        "BAND",
+        "LESSONS",
+        "WIRED",
+        "KART",
+        "TAPIRS",
+        "TEAM",
+        "RESEEDS",
+        "SQUAD",
+        "ESQUIRE",
+        "BROS."
+    ],
+    "categories": [
+        {
+            "title": "GROUP",
+            "words": [
+                "BAND",
+                "PARTY",
+                "SQUAD",
+                "TEAM"
+            ]
+        },
+        {
+            "title": "MAGAZINES",
+            "words": [
+                "ESQUIRE",
+                "TIME",
+                "VARIETY",
+                "WIRED"
+            ]
+        },
+        {
+            "title": "SUPER MARIO ___ GAMES",
+            "words": [
+                "BROS.",
+                "GALAXY",
+                "KART",
+                "WORLD"
+            ]
+        },
+        {
+            "title": "HOMOPHONES OF WORDS MEANING \"DIMINISHES\"",
+            "words": [
+                "LESSONS",
+                "RESEEDS",
+                "TAPIRS",
+                "WAYNE'S"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:06.479"
+}
