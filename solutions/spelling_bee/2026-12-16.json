@@ -1,0 +1,53 @@
+{
+    "puzzle_id": 28199,
+    "ds": "2026-12-16",
+    "center": "w",
+    "letters": [
+        "h",
+        "i",
+        "t",
+        "w",
+        "l",
+        "o",
+        "d"
+    ],
+    "pangrams": [
+        "withhold"
+    ],
+    "valid_answers": [
+        "width",
+        "wool",
+        "twit",
+        "wild",
+        "howl",
+        "with",
+        "twilit",
+        "willow",
+        "will",
+        "wilt",
+        "hollow",
+        "widowhood",
+        "withhold",
+        "wood",
+        "twill",
+        "whit",
+        "widow",
+        "wildwood"
+    ],
+    "invalid_answers": [
+        "wittol",
+        "whid",
+        "dhow",
+        "wold",
+        "whitlow",
+        "woodlot"
+    ],
+    "missed_answers": [
+        "woot",
+        "woohoo"
+    ],
+    "solve_time": "0:00:00.062",
+    "score": 47,
+    "percentage": 92.15686274509804,
+    "rank": "GENIUS"
+}

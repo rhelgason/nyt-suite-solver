@@ -1,339 +1,66 @@
 {
-    "puzzle_id": 2933,
+    "puzzle_id": 2934,
     "ds": "2026-12-16",
     "sides": [
         [
-            "r",
-            "p",
-            "f"
+            "h",
+            "u",
+            "p"
+        ],
+        [
+            "m",
+            "c",
+            "s"
+        ],
+        [
+            "k",
+            "t",
+            "d"
         ],
         [
             "o",
             "a",
-            "q"
-        ],
-        [
-            "d",
-            "u",
-            "z"
-        ],
-        [
-            "s",
-            "n",
             "i"
         ]
     ],
     "valid_answers": [
         [
-            "unzip",
-            "poufs",
-            "squadron"
+            "amidships",
+            "sickout"
         ],
         [
-            "unzips",
-            "sofas",
-            "squadron"
+            "amidships",
+            "sickouts"
         ],
         [
-            "unzips",
-            "squadron",
-            "naif"
+            "chopsticks",
+            "stadium"
         ],
         [
-            "unzips",
-            "squadron",
-            "naifs"
+            "dispatch",
+            "hokum"
         ],
         [
-            "unzips",
-            "squads",
-            "sofar"
-        ],
-        [
-            "unzips",
-            "squids",
-            "sofar"
-        ],
-        [
-            "zaps",
-            "squadron",
-            "naif"
-        ],
-        [
-            "zaps",
-            "squadron",
-            "naifs"
-        ],
-        [
-            "zips",
-            "sofas",
-            "squadron"
-        ],
-        [
-            "zips",
-            "squadron",
-            "naif"
-        ],
-        [
-            "zips",
-            "squadron",
-            "naifs"
+            "hopsacks",
+            "stadium"
         ]
     ],
     "invalid_answers": [
         [
-            "fops",
-            "squadron",
-            "nazi"
+            "amidships",
+            "stickouts"
         ],
         [
-            "forzando",
-            "opus",
-            "squid"
+            "hockshops",
+            "stadium"
         ],
         [
-            "forzando",
-            "opus",
-            "squids"
-        ],
-        [
-            "forzandos",
-            "sapid",
-            "daiquiri"
-        ],
-        [
-            "forzandos",
-            "saps",
-            "squid"
-        ],
-        [
-            "forzandos",
-            "saps",
-            "squids"
-        ],
-        [
-            "forzandos",
-            "sauropod",
-            "daiquiri"
-        ],
-        [
-            "forzandos",
-            "sauropods",
-            "squid"
-        ],
-        [
-            "forzandos",
-            "sauropods",
-            "squids"
-        ],
-        [
-            "forzandos",
-            "sopors",
-            "squid"
-        ],
-        [
-            "forzandos",
-            "sopors",
-            "squids"
-        ],
-        [
-            "forzandos",
-            "sops",
-            "squid"
-        ],
-        [
-            "forzandos",
-            "sops",
-            "squids"
-        ],
-        [
-            "forzandos",
-            "soups",
-            "squid"
-        ],
-        [
-            "forzandos",
-            "soups",
-            "squids"
-        ],
-        [
-            "forzandos",
-            "soursops",
-            "squid"
-        ],
-        [
-            "forzandos",
-            "soursops",
-            "squids"
-        ],
-        [
-            "forzandos",
-            "spars",
-            "squid"
-        ],
-        [
-            "forzandos",
-            "spars",
-            "squids"
-        ],
-        [
-            "forzandos",
-            "spas",
-            "squid"
-        ],
-        [
-            "forzandos",
-            "spas",
-            "squids"
-        ],
-        [
-            "forzandos",
-            "spiroid",
-            "daiquiri"
-        ],
-        [
-            "forzandos",
-            "spurious",
-            "squad"
-        ],
-        [
-            "forzandos",
-            "spurious",
-            "squadron"
-        ],
-        [
-            "forzandos",
-            "spurious",
-            "squads"
-        ],
-        [
-            "forzandos",
-            "spurious",
-            "squid"
-        ],
-        [
-            "forzandos",
-            "spurious",
-            "squids"
-        ],
-        [
-            "forzandos",
-            "spurs",
-            "squid"
-        ],
-        [
-            "forzandos",
-            "spurs",
-            "squids"
-        ],
-        [
-            "forzandos",
-            "squad",
-            "diapason"
-        ],
-        [
-            "forzandos",
-            "squad",
-            "diaspora"
-        ],
-        [
-            "forzandos",
-            "squad",
-            "diasporas"
-        ],
-        [
-            "forzandos",
-            "squad",
-            "dips"
-        ],
-        [
-            "forzandos",
-            "squad",
-            "drip"
-        ],
-        [
-            "forzandos",
-            "squad",
-            "drips"
-        ],
-        [
-            "forzandos",
-            "squads",
-            "sapid"
-        ],
-        [
-            "forzandos",
-            "squads",
-            "spiroid"
-        ],
-        [
-            "forzandos",
-            "squads",
-            "spurious"
-        ],
-        [
-            "forzandos",
-            "squid",
-            "diapason"
-        ],
-        [
-            "forzandos",
-            "squid",
-            "diaspora"
-        ],
-        [
-            "forzandos",
-            "squid",
-            "diasporas"
-        ],
-        [
-            "forzandos",
-            "squid",
-            "dips"
-        ],
-        [
-            "forzandos",
-            "squid",
-            "drip"
-        ],
-        [
-            "forzandos",
-            "squid",
-            "drips"
-        ],
-        [
-            "forzandos",
-            "squid",
-            "drop"
-        ],
-        [
-            "forzandos",
-            "squid",
-            "drops"
-        ],
-        [
-            "forzandos",
-            "squids",
-            "sapid"
-        ],
-        [
-            "forzandos",
-            "squids",
-            "sapor"
-        ],
-        [
-            "forzandos",
-            "squids",
-            "saps"
-        ],
-        [
-            "forzandos",
-            "squids",
-            "sauropod"
+            "mudcaps",
+            "stockish"
         ]
     ],
-    "num_valid_answers": 11,
-    "num_invalid_answers": 90,
-    "shortest_answer_length": 3,
-    "solve_time": "0:00:01.946"
+    "num_valid_answers": 5,
+    "num_invalid_answers": 3,
+    "shortest_answer_length": 2,
+    "solve_time": "0:00:00.427"
 }

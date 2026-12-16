@@ -10,12 +10,12 @@ also be used interactively or headlessly.
 <!-- STATS:START -->
 ## Lifetime results
 
-_Auto-generated from `solutions/` · **5376** puzzles solved across 7 games (through 2026-12-16)._
+_Auto-generated from `solutions/` · **5377** puzzles solved across 7 games (through 2026-12-16)._
 
 <div align="center">
 <table>
 <tr><th>Game</th><th>Puzzles</th><th>Avg score</th><th>p90 runtime</th></tr>
-<tr><td>Spelling Bee</td><td>148</td><td>97.4%</td><td>106 ms</td></tr>
+<tr><td>Spelling Bee</td><td>149</td><td>97.3%</td><td>106 ms</td></tr>
 <tr><td>Letter Boxed</td><td>145</td><td>2.2 words</td><td>2.29 s</td></tr>
 <tr><td>Sudoku</td><td>435</td><td>100%</td><td>0.30 ms</td></tr>
 <tr><td>Wordle (easy)</td><td>2003</td><td>3.8 guesses</td><td>6.31 s</td></tr>
