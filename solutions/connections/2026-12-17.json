@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1400,
+    "ds": "2026-12-17",
+    "words": [
+        "OVERLOOK",
+        "HOPSCOTCH",
+        "KNITTING NEEDLES",
+        "REDRUM",
+        "JINX",
+        "MISS",
+        "TYPEWRITER",
+        "TWINS",
+        "MAHJONG TILES",
+        "GREAT MINDS",
+        "SKIP",
+        "VIRGIN",
+        "SAME",
+        "FRYE",
+        "TAP SHOES",
+        "OMIT"
+    ],
+    "categories": [
+        {
+            "title": "FAIL TO INCLUDE",
+            "words": [
+                "MISS",
+                "OMIT",
+                "OVERLOOK",
+                "SKIP"
+            ]
+        },
+        {
+            "title": "THINGS THAT MAKE A CLACKING SOUND",
+            "words": [
+                "KNITTING NEEDLES",
+                "MAHJONG TILES",
+                "TAP SHOES",
+                "TYPEWRITER"
+            ]
+        },
+        {
+            "title": "THINGS YOU SAY WHEN YOU DO THE SAME THING AS SOMEONE ELSE",
+            "words": [
+                "GREAT MINDS",
+                "JINX",
+                "SAME",
+                "TWINS"
+            ]
+        },
+        {
+            "title": "ENDING IN LIQUORS",
+            "words": [
+                "FRYE",
+                "HOPSCOTCH",
+                "REDRUM",
+                "VIRGIN"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:07.002"
+}

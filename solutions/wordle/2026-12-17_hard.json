@@ -1,0 +1,16 @@
+{
+    "puzzle_id": 5163,
+    "ds": "2026-12-17",
+    "mode": "hard",
+    "solution": "vroom",
+    "guesses": [
+        "tares",
+        "prion",
+        "broom",
+        "groom",
+        "vroom"
+    ],
+    "num_guesses": 5,
+    "solved": true,
+    "solve_time": "0:00:00.053"
+}
