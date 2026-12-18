@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1411,
+    "ds": "2026-12-18",
+    "words": [
+        "SONIC",
+        "BAND",
+        "MONKEY",
+        "HORSE",
+        "BARS",
+        "TAILS",
+        "TACKS",
+        "KNUCKLES",
+        "AUDIO",
+        "CUFFS",
+        "RINGS",
+        "COLLAR",
+        "ACOUSTIC",
+        "BEAM",
+        "LAPELS",
+        "PHONIC"
+    ],
+    "categories": [
+        {
+            "title": "RELATING TO SOUND",
+            "words": [
+                "ACOUSTIC",
+                "AUDIO",
+                "PHONIC",
+                "SONIC"
+            ]
+        },
+        {
+            "title": "GYMNASTICS APPARATUS",
+            "words": [
+                "BARS",
+                "BEAM",
+                "HORSE",
+                "RINGS"
+            ]
+        },
+        {
+            "title": "PARTS OF A TAILCOAT",
+            "words": [
+                "COLLAR",
+                "CUFFS",
+                "LAPELS",
+                "TAILS"
+            ]
+        },
+        {
+            "title": "BRASS ___",
+            "words": [
+                "BAND",
+                "KNUCKLES",
+                "MONKEY",
+                "TACKS"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:06.928"
+}
