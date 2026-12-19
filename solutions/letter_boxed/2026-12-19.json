@@ -1,0 +1,50 @@
+{
+    "puzzle_id": 2937,
+    "ds": "2026-12-19",
+    "sides": [
+        [
+            "q",
+            "t",
+            "o"
+        ],
+        [
+            "n",
+            "e",
+            "j"
+        ],
+        [
+            "i",
+            "b",
+            "y"
+        ],
+        [
+            "a",
+            "l",
+            "u"
+        ]
+    ],
+    "valid_answers": [
+        [
+            "joinable",
+            "equitably"
+        ],
+        [
+            "joinable",
+            "equity"
+        ]
+    ],
+    "invalid_answers": [
+        [
+            "joinable",
+            "equinity"
+        ],
+        [
+            "jojoba",
+            "antiquely"
+        ]
+    ],
+    "num_valid_answers": 2,
+    "num_invalid_answers": 2,
+    "shortest_answer_length": 2,
+    "solve_time": "0:00:00.067"
+}

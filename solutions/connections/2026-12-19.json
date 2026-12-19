@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1408,
+    "ds": "2026-12-19",
+    "words": [
+        "GREEN",
+        "FISH",
+        "COMMON",
+        "AQUARIUM",
+        "ARIEL",
+        "FILTER",
+        "QUAD",
+        "LEG",
+        "FERRET",
+        "TAG",
+        "CANCEL",
+        "FUMBLE",
+        "STICKER",
+        "SQUARE",
+        "ROOT",
+        "CAPTION"
+    ],
+    "categories": [
+        {
+            "title": "OPEN PUBLIC SPACES",
+            "words": [
+                "COMMON",
+                "GREEN",
+                "QUAD",
+                "SQUARE"
+            ]
+        },
+        {
+            "title": "SOCIAL MEDIA PIC ADD-ONS",
+            "words": [
+                "CAPTION",
+                "FILTER",
+                "STICKER",
+                "TAG"
+            ]
+        },
+        {
+            "title": "RUMMAGE (AROUND)",
+            "words": [
+                "FERRET",
+                "FISH",
+                "FUMBLE",
+                "ROOT"
+            ]
+        },
+        {
+            "title": "ZODIAC SIGNS WITH LAST LETTER CHANGED",
+            "words": [
+                "AQUARIUM",
+                "ARIEL",
+                "CANCEL",
+                "LEG"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:04.785"
+}
