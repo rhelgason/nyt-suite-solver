@@ -1,0 +1,19 @@
+{
+    "puzzle_id": 1231,
+    "ds": "2026-12-20",
+    "clue": "Make the decision",
+    "theme_words": [
+        "arbiter",
+        "judge",
+        "magistrate",
+        "official",
+        "referee"
+    ],
+    "spangram": "itsyourcall",
+    "solved": false,
+    "theme_words_found": 4,
+    "theme_words_total": 5,
+    "candidates": 3184,
+    "truncated": true,
+    "solve_time": "0:01:01.182"
+}

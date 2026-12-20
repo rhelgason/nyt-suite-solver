@@ -1,0 +1,17 @@
+{
+    "puzzle_id": 4751,
+    "ds": "2026-12-20",
+    "mode": "hard",
+    "solution": "nexus",
+    "guesses": [
+        "tares",
+        "lends",
+        "neuks",
+        "negus",
+        "nevus",
+        "nexus"
+    ],
+    "num_guesses": 6,
+    "solved": true,
+    "solve_time": "0:00:00.067"
+}

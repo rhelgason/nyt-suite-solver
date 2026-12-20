@@ -1,0 +1,49 @@
+{
+    "puzzle_id": 2938,
+    "ds": "2026-12-20",
+    "sides": [
+        [
+            "l",
+            "o",
+            "y"
+        ],
+        [
+            "a",
+            "i",
+            "c"
+        ],
+        [
+            "p",
+            "f",
+            "j"
+        ],
+        [
+            "h",
+            "r",
+            "t"
+        ]
+    ],
+    "valid_answers": [
+        [
+            "jota",
+            "apocryphal",
+            "lift"
+        ],
+        [
+            "raja",
+            "apocryphal",
+            "lift"
+        ]
+    ],
+    "invalid_answers": [
+        [
+            "fiji",
+            "iota",
+            "apocryphal"
+        ]
+    ],
+    "num_valid_answers": 2,
+    "num_invalid_answers": 1,
+    "shortest_answer_length": 3,
+    "solve_time": "0:00:00.301"
+}
