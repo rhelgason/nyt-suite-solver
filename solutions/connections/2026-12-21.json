@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1416,
+    "ds": "2026-12-21",
+    "words": [
+        "RABBIT",
+        "BRIDGE",
+        "WORM",
+        "GRUB",
+        "STRADDLE",
+        "FOX",
+        "PIKE",
+        "NECK",
+        "SPLIT",
+        "STRINGS",
+        "PIGEON",
+        "CHOW",
+        "TUCK",
+        "NOSH",
+        "PEGS",
+        "EATS"
+    ],
+    "categories": [
+        {
+            "title": "INFORMAL WORDS FOR FOOD",
+            "words": [
+                "CHOW",
+                "EATS",
+                "GRUB",
+                "NOSH"
+            ]
+        },
+        {
+            "title": "PARTS OF A VIOLIN",
+            "words": [
+                "BRIDGE",
+                "NECK",
+                "PEGS",
+                "STRINGS"
+            ]
+        },
+        {
+            "title": "GYMNASTICS JUMPS",
+            "words": [
+                "PIKE",
+                "SPLIT",
+                "STRADDLE",
+                "TUCK"
+            ]
+        },
+        {
+            "title": "ANIMALS THAT CAN PRECEDE THE WORD \"HOLE\"",
+            "words": [
+                "FOX",
+                "PIGEON",
+                "RABBIT",
+                "WORM"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:04.442"
+}
