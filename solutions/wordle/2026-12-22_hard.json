@@ -1,0 +1,16 @@
+{
+    "puzzle_id": 2971,
+    "ds": "2026-12-22",
+    "mode": "hard",
+    "solution": "dozen",
+    "guesses": [
+        "tares",
+        "loden",
+        "doven",
+        "doyen",
+        "dozen"
+    ],
+    "num_guesses": 5,
+    "solved": true,
+    "solve_time": "0:00:00.120"
+}
