@@ -1,0 +1,58 @@
+{
+    "puzzle_id": 2941,
+    "ds": "2026-12-23",
+    "sides": [
+        [
+            "r",
+            "n",
+            "i"
+        ],
+        [
+            "h",
+            "c",
+            "f"
+        ],
+        [
+            "y",
+            "u",
+            "s"
+        ],
+        [
+            "a",
+            "o",
+            "d"
+        ]
+    ],
+    "valid_answers": [
+        [
+            "crayfish",
+            "hound"
+        ],
+        [
+            "crayfish",
+            "hounds"
+        ]
+    ],
+    "invalid_answers": [
+        [
+            "crayfish",
+            "honduran"
+        ],
+        [
+            "crayfish",
+            "hondurans"
+        ],
+        [
+            "crayfish",
+            "honduras"
+        ],
+        [
+            "crayfish",
+            "hudson"
+        ]
+    ],
+    "num_valid_answers": 2,
+    "num_invalid_answers": 4,
+    "shortest_answer_length": 2,
+    "solve_time": "0:00:00.176"
+}

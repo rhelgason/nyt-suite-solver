@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1421,
+    "ds": "2026-12-23",
+    "words": [
+        "HAN",
+        "CUT",
+        "WON",
+        "TANG",
+        "YUAN",
+        "JACK",
+        "SONG",
+        "GRAPE",
+        "CLEMENT",
+        "TRACK",
+        "YEN",
+        "NUMBER",
+        "RICK",
+        "ORANG",
+        "INDIANA",
+        "DONG"
+    ],
+    "categories": [
+        {
+            "title": "PIECE OF MUSIC",
+            "words": [
+                "CUT",
+                "NUMBER",
+                "SONG",
+                "TRACK"
+            ]
+        },
+        {
+            "title": "ASIAN CURRENCIES",
+            "words": [
+                "DONG",
+                "WON",
+                "YEN",
+                "YUAN"
+            ]
+        },
+        {
+            "title": "RECURRING HARRISON FORD CHARACTERS, FAMILIARLY",
+            "words": [
+                "HAN",
+                "INDIANA",
+                "JACK",
+                "RICK"
+            ]
+        },
+        {
+            "title": "STARTS OF CITRUS FRUITS",
+            "words": [
+                "CLEMENT",
+                "GRAPE",
+                "ORANG",
+                "TANG"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:04.360"
+}

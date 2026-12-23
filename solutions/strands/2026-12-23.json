@@ -1,0 +1,21 @@
+{
+    "puzzle_id": 1234,
+    "ds": "2026-12-23",
+    "clue": "Winter fun",
+    "theme_words": [
+        "hill",
+        "mittens",
+        "runners",
+        "saucer",
+        "snow",
+        "toboggan",
+        "whee"
+    ],
+    "spangram": "sledding",
+    "solved": true,
+    "theme_words_found": 7,
+    "theme_words_total": 7,
+    "candidates": 17,
+    "truncated": false,
+    "solve_time": "0:00:00.212"
+}
