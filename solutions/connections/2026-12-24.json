@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1420,
+    "ds": "2026-12-24",
+    "words": [
+        "CHAPTER",
+        "SCORE",
+        "VOLUME",
+        "PERIOD",
+        "MASSAGE",
+        "AREA",
+        "KNEAD",
+        "CLOCKWISE",
+        "PROOF",
+        "ULTRASOUND",
+        "STAGE",
+        "ANGLE",
+        "INSPIRATIONAL",
+        "BAKE",
+        "LENGTH",
+        "PHASE"
+    ],
+    "categories": [
+        {
+            "title": "STRETCH OF TIME",
+            "words": [
+                "CHAPTER",
+                "PERIOD",
+                "PHASE",
+                "STAGE"
+            ]
+        },
+        {
+            "title": "THINGS CALCULATED IN GEOMETRY",
+            "words": [
+                "ANGLE",
+                "AREA",
+                "LENGTH",
+                "VOLUME"
+            ]
+        },
+        {
+            "title": "BREADMAKING VERBS",
+            "words": [
+                "BAKE",
+                "KNEAD",
+                "PROOF",
+                "SCORE"
+            ]
+        },
+        {
+            "title": "ENDING IN SYNONYMS FOR \"PRUDENT\"",
+            "words": [
+                "CLOCKWISE",
+                "INSPIRATIONAL",
+                "MASSAGE",
+                "ULTRASOUND"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:04.519"
+}
