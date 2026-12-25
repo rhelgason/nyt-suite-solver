@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1404,
+    "ds": "2026-12-25",
+    "words": [
+        "🎅🏻",
+        "🌲",
+        "🎁",
+        "❄️",
+        "LITTLE",
+        "LONG",
+        "PERFECT",
+        "SAINT",
+        "FUTURE",
+        "BATON",
+        "FINGERPRINT",
+        "YEARN",
+        "ZEBRA STRIPES",
+        "PAST",
+        "ACHE",
+        "DNA"
+    ],
+    "categories": [
+        {
+            "title": "FAMOUSLY UNIQUE THINGS",
+            "words": [
+                "DNA",
+                "FINGERPRINT",
+                "ZEBRA STRIPES",
+                "❄️"
+            ]
+        },
+        {
+            "title": "FEEL A STRONG DESIRE (FOR)",
+            "words": [
+                "ACHE",
+                "LONG",
+                "YEARN",
+                "🌲"
+            ]
+        },
+        {
+            "title": "WORDS IN VERB TENSE NAMES",
+            "words": [
+                "FUTURE",
+                "PAST",
+                "PERFECT",
+                "🎁"
+            ]
+        },
+        {
+            "title": "FIRST WORDS IN U.S. STATE CAPITAL NAMES",
+            "words": [
+                "BATON",
+                "LITTLE",
+                "SAINT",
+                "🎅🏻"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:04.586"
+}

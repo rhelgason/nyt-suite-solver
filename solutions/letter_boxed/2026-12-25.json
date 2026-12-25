@@ -1,0 +1,41 @@
+{
+    "puzzle_id": 2942,
+    "ds": "2026-12-25",
+    "sides": [
+        [
+            "c",
+            "i",
+            "o"
+        ],
+        [
+            "r",
+            "a",
+            "t"
+        ],
+        [
+            "z",
+            "d",
+            "q"
+        ],
+        [
+            "p",
+            "e",
+            "u"
+        ]
+    ],
+    "valid_answers": [
+        [
+            "poetizer",
+            "reacquired"
+        ],
+        [
+            "protozoa",
+            "acquired"
+        ]
+    ],
+    "invalid_answers": [],
+    "num_valid_answers": 2,
+    "num_invalid_answers": 0,
+    "shortest_answer_length": 2,
+    "solve_time": "0:00:00.131"
+}
