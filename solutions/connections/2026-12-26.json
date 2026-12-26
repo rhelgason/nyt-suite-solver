@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1417,
+    "ds": "2026-12-26",
+    "words": [
+        "BOB",
+        "FRY",
+        "NON",
+        "NOD",
+        "TOT",
+        "MOM",
+        "BOP",
+        "DIS",
+        "BLUE",
+        "SKIN",
+        "UN",
+        "BOUNCE",
+        "SKINNY",
+        "ANTI",
+        "BOYFRIEND",
+        "CHIP"
+    ],
+    "categories": [
+        {
+            "title": "NEGATIVE PREFIXES",
+            "words": [
+                "ANTI",
+                "DIS",
+                "NON",
+                "UN"
+            ]
+        },
+        {
+            "title": "MOVE UP AND DOWN",
+            "words": [
+                "BOB",
+                "BOP",
+                "BOUNCE",
+                "NOD"
+            ]
+        },
+        {
+            "title": "KINDS OF JEANS",
+            "words": [
+                "BLUE",
+                "BOYFRIEND",
+                "MOM",
+                "SKINNY"
+            ]
+        },
+        {
+            "title": "UNIT OF A POTATO-BASED SNACK",
+            "words": [
+                "CHIP",
+                "FRY",
+                "SKIN",
+                "TOT"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:04.621"
+}
