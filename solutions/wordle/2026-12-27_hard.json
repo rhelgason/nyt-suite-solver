@@ -1,0 +1,15 @@
+{
+    "puzzle_id": 1531,
+    "ds": "2026-12-27",
+    "mode": "hard",
+    "solution": "guilt",
+    "guesses": [
+        "tares",
+        "litho",
+        "glint",
+        "guilt"
+    ],
+    "num_guesses": 4,
+    "solved": true,
+    "solve_time": "0:00:00.066"
+}

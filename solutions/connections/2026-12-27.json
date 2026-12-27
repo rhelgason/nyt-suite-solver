@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1419,
+    "ds": "2026-12-27",
+    "words": [
+        "LOG",
+        "JAM",
+        "HAYWIRE",
+        "RECORD",
+        "SCRAPE",
+        "SCRATCH",
+        "SCREEN",
+        "SAMPLE",
+        "MIX",
+        "FIX",
+        "GRATE",
+        "EUROPE",
+        "AMICABLE",
+        "PICKLE",
+        "LOOP",
+        "POKER"
+    ],
+    "categories": [
+        {
+            "title": "TOUGH SITUATION",
+            "words": [
+                "FIX",
+                "JAM",
+                "PICKLE",
+                "SCRAPE"
+            ]
+        },
+        {
+            "title": "SEEN AROUND A FIREPLACE",
+            "words": [
+                "GRATE",
+                "LOG",
+                "POKER",
+                "SCREEN"
+            ]
+        },
+        {
+            "title": "THINGS A DJ MIGHT DO",
+            "words": [
+                "LOOP",
+                "MIX",
+                "SAMPLE",
+                "SCRATCH"
+            ]
+        },
+        {
+            "title": "ENDING IN BINDING MATERIALS",
+            "words": [
+                "AMICABLE",
+                "EUROPE",
+                "HAYWIRE",
+                "RECORD"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:04.395"
+}
