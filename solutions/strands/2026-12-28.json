@@ -1,0 +1,21 @@
+{
+    "puzzle_id": 1241,
+    "ds": "2026-12-28",
+    "clue": "Capricorny",
+    "theme_words": [
+        "beard",
+        "hooves",
+        "horns",
+        "muzzle",
+        "udder",
+        "wattles",
+        "withers"
+    ],
+    "spangram": "thegoat",
+    "solved": false,
+    "theme_words_found": 5,
+    "theme_words_total": 7,
+    "candidates": 31798,
+    "truncated": true,
+    "solve_time": "0:01:00.839"
+}

@@ -1,0 +1,49 @@
+{
+    "puzzle_id": 2946,
+    "ds": "2026-12-28",
+    "sides": [
+        [
+            "n",
+            "o",
+            "e"
+        ],
+        [
+            "a",
+            "p",
+            "l"
+        ],
+        [
+            "m",
+            "h",
+            "t"
+        ],
+        [
+            "z",
+            "u",
+            "r"
+        ]
+    ],
+    "valid_answers": [
+        [
+            "hazelnut",
+            "tempore"
+        ],
+        [
+            "hazelnut",
+            "tromp"
+        ],
+        [
+            "hazelnut",
+            "trompe"
+        ],
+        [
+            "morph",
+            "hazelnut"
+        ]
+    ],
+    "invalid_answers": [],
+    "num_valid_answers": 4,
+    "num_invalid_answers": 0,
+    "shortest_answer_length": 2,
+    "solve_time": "0:00:00.186"
+}
