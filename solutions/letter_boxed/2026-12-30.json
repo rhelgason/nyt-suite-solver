@@ -1,0 +1,82 @@
+{
+    "puzzle_id": 2954,
+    "ds": "2026-12-30",
+    "sides": [
+        [
+            "t",
+            "o",
+            "g"
+        ],
+        [
+            "i",
+            "b",
+            "r"
+        ],
+        [
+            "w",
+            "n",
+            "u"
+        ],
+        [
+            "a",
+            "l",
+            "h"
+        ]
+    ],
+    "valid_answers": [
+        [
+            "athwart",
+            "troubling"
+        ],
+        [
+            "bailout",
+            "throwing"
+        ],
+        [
+            "bailout",
+            "thwarting"
+        ],
+        [
+            "blowout",
+            "throating"
+        ],
+        [
+            "blowout",
+            "thwarting"
+        ],
+        [
+            "bought",
+            "trawling"
+        ],
+        [
+            "thwart",
+            "troubling"
+        ],
+        [
+            "thwarting",
+            "globulin"
+        ],
+        [
+            "turnabout",
+            "twilight"
+        ],
+        [
+            "twilight",
+            "turnabout"
+        ],
+        [
+            "wrought",
+            "tabling"
+        ]
+    ],
+    "invalid_answers": [
+        [
+            "wrathing",
+            "globulin"
+        ]
+    ],
+    "num_valid_answers": 11,
+    "num_invalid_answers": 1,
+    "shortest_answer_length": 2,
+    "solve_time": "0:00:00.228"
+}

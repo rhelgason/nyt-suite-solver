@@ -1,0 +1,20 @@
+{
+    "puzzle_id": 1243,
+    "ds": "2026-12-30",
+    "clue": "High esteem",
+    "theme_words": [
+        "admire",
+        "adore",
+        "deify",
+        "exalt",
+        "glorify",
+        "revere"
+    ],
+    "spangram": "putonapedestal",
+    "solved": false,
+    "theme_words_found": 3,
+    "theme_words_total": 6,
+    "candidates": 12876,
+    "truncated": true,
+    "solve_time": "0:01:02.898"
+}

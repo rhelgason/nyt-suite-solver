@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1430,
+    "ds": "2026-12-30",
+    "words": [
+        "SUPERSONIC",
+        "MAN",
+        "OUT OF",
+        "YOU",
+        "DOUGH",
+        "MINUS",
+        "DOGS",
+        "LIGHTNING",
+        "TIGRIS",
+        "FURIOUS",
+        "PHILLY",
+        "WIGHT",
+        "SANS",
+        "SKYE",
+        "METEORIC",
+        "LACKING"
+    ],
+    "categories": [
+        {
+            "title": "WITHOUT",
+            "words": [
+                "LACKING",
+                "MINUS",
+                "OUT OF",
+                "SANS"
+            ]
+        },
+        {
+            "title": "VERY FAST",
+            "words": [
+                "FURIOUS",
+                "LIGHTNING",
+                "METEORIC",
+                "SUPERSONIC"
+            ]
+        },
+        {
+            "title": "ISLE OF ___",
+            "words": [
+                "DOGS",
+                "MAN",
+                "SKYE",
+                "WIGHT"
+            ]
+        },
+        {
+            "title": "HOMOPHONES OF TERMS FOR FEMALE ANIMALS",
+            "words": [
+                "DOUGH",
+                "PHILLY",
+                "TIGRIS",
+                "YOU"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:04.408"
+}
