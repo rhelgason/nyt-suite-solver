@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1406,
+    "ds": "2026-12-31",
+    "words": [
+        "MIDNIGHT",
+        "BALL DROP",
+        "RAVE REVIEW",
+        "CHEERIO",
+        "HEY YA",
+        "ROYAL",
+        "HOP TO IT",
+        "GET BUSY",
+        "DISCO FRIES",
+        "ONION RING",
+        "MILKSHAKE",
+        "POWDER",
+        "DONUT",
+        "ROBIN'S EGG",
+        "BAGEL",
+        "CRAZY IN LOVE"
+    ],
+    "categories": [
+        {
+            "title": "TORUS-SHAPED FOOD",
+            "words": [
+                "BAGEL",
+                "CHEERIO",
+                "DONUT",
+                "ONION RING"
+            ]
+        },
+        {
+            "title": "HIT SONGS FROM 2003",
+            "words": [
+                "CRAZY IN LOVE",
+                "GET BUSY",
+                "HEY YA",
+                "MILKSHAKE"
+            ]
+        },
+        {
+            "title": "KINDS OF BLUE",
+            "words": [
+                "MIDNIGHT",
+                "POWDER",
+                "ROBIN'S EGG",
+                "ROYAL"
+            ]
+        },
+        {
+            "title": "STARTING WITH DANCE EVENTS",
+            "words": [
+                "BALL DROP",
+                "DISCO FRIES",
+                "HOP TO IT",
+                "RAVE REVIEW"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:04.677"
+}

@@ -1,0 +1,15 @@
+{
+    "puzzle_id": 1539,
+    "ds": "2026-12-31",
+    "mode": "hard",
+    "solution": "shiny",
+    "guesses": [
+        "tares",
+        "spoil",
+        "swink",
+        "shiny"
+    ],
+    "num_guesses": 4,
+    "solved": true,
+    "solve_time": "0:00:00.058"
+}

@@ -1,0 +1,20 @@
+{
+    "puzzle_id": 1244,
+    "ds": "2026-12-31",
+    "clue": "Should auld acquaintance be forgot",
+    "theme_words": [
+        "ball",
+        "crowds",
+        "drop",
+        "midnight",
+        "noisemakers",
+        "song"
+    ],
+    "spangram": "timessquare",
+    "solved": false,
+    "theme_words_found": 4,
+    "theme_words_total": 6,
+    "candidates": 108,
+    "truncated": true,
+    "solve_time": "0:01:05.190"
+}
