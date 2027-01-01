@@ -1,0 +1,47 @@
+{
+    "puzzle_id": 28059,
+    "ds": "2027-01-01",
+    "center": "x",
+    "letters": [
+        "t",
+        "i",
+        "l",
+        "c",
+        "p",
+        "e",
+        "x"
+    ],
+    "pangrams": [
+        "explicit"
+    ],
+    "valid_answers": [
+        "pixel",
+        "textile",
+        "excel",
+        "expellee",
+        "telex",
+        "except",
+        "exec",
+        "exit",
+        "expel",
+        "exile",
+        "expect",
+        "excite",
+        "pixie",
+        "teletext",
+        "explicit",
+        "text"
+    ],
+    "invalid_answers": [
+        "exciple",
+        "ilex",
+        "ixtle",
+        "plex",
+        "exilic"
+    ],
+    "missed_answers": [],
+    "solve_time": "0:00:00.067",
+    "score": 50,
+    "percentage": 100.0,
+    "rank": "QUEEN_BEE"
+}

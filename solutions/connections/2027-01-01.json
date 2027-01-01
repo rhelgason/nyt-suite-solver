@@ -1,0 +1,110 @@
+{
+    "puzzle_id": 1410,
+    "ds": "2027-01-01",
+    "words": [
+        "FRESH",
+        "START",
+        "CLEAN",
+        "SLATE",
+        "RESET",
+        "LEGEND",
+        "SCALE",
+        "TALES",
+        "STEAL",
+        "STOP",
+        "BRIGHT",
+        "COMPASS",
+        "LAP",
+        "CRISP",
+        "LEAST",
+        "INSET"
+    ],
+    "categories": [
+        {
+            "title": "INVIGORATING ADJECTIVES",
+            "words": [
+                "BRIGHT",
+                "CLEAN",
+                "CRISP",
+                "FRESH"
+            ]
+        },
+        {
+            "title": "PARTS OF A MAP",
+            "words": [
+                "COMPASS",
+                "INSET",
+                "LEGEND",
+                "SCALE"
+            ]
+        },
+        {
+            "title": "BUTTONS ON A STOPWATCH",
+            "words": [
+                "LAP",
+                "RESET",
+                "START",
+                "STOP"
+            ]
+        },
+        {
+            "title": "ANAGRAMS",
+            "words": [
+                "LEAST",
+                "SLATE",
+                "STEAL",
+                "TALES"
+            ]
+        }
+    ],
+    "solved": true,
+    "groups_found": 4,
+    "mistakes": 0,
+    "guesses": [
+        {
+            "guess": [
+                "COMPASS",
+                "INSET",
+                "LEGEND",
+                "SCALE"
+            ],
+            "result": "correct",
+            "group": "PARTS OF A MAP",
+            "connection": "Elements commonly found on a map (compass rose, legend, scale bar, inset map)"
+        },
+        {
+            "guess": [
+                "LEAST",
+                "SLATE",
+                "STEAL",
+                "TALES"
+            ],
+            "result": "correct",
+            "group": "ANAGRAMS",
+            "connection": "All are anagrams of each other"
+        },
+        {
+            "guess": [
+                "BRIGHT",
+                "CLEAN",
+                "CRISP",
+                "FRESH"
+            ],
+            "result": "correct",
+            "group": "INVIGORATING ADJECTIVES",
+            "connection": "Adjectives that form nouns by adding the suffix –ness (freshness, brightness, crispness, cleanliness)"
+        },
+        {
+            "guess": [
+                "LAP",
+                "RESET",
+                "START",
+                "STOP"
+            ],
+            "result": "correct",
+            "group": "BUTTONS ON A STOPWATCH",
+            "connection": ""
+        }
+    ],
+    "solve_time": "0:00:03.980"
+}

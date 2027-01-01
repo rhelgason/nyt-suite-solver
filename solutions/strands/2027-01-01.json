@@ -1,0 +1,21 @@
+{
+    "puzzle_id": 1240,
+    "ds": "2027-01-01",
+    "clue": "Let it all out",
+    "theme_words": [
+        "ardor",
+        "bliss",
+        "fury",
+        "misery",
+        "panic",
+        "rapture",
+        "spite"
+    ],
+    "spangram": "bigfeelings",
+    "solved": false,
+    "theme_words_found": 0,
+    "theme_words_total": 7,
+    "candidates": 0,
+    "truncated": true,
+    "solve_time": "0:01:00.716"
+}
