@@ -1,0 +1,16 @@
+{
+    "puzzle_id": 2360,
+    "ds": "2027-01-02",
+    "mode": "hard",
+    "solution": "corps",
+    "guesses": [
+        "tares",
+        "duros",
+        "morns",
+        "borks",
+        "corps"
+    ],
+    "num_guesses": 5,
+    "solved": true,
+    "solve_time": "0:00:00.035"
+}

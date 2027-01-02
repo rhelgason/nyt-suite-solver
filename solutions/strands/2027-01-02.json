@@ -1,0 +1,21 @@
+{
+    "puzzle_id": 1246,
+    "ds": "2027-01-02",
+    "clue": "River deep, river wide",
+    "theme_words": [
+        "algae",
+        "driftwood",
+        "fish",
+        "reed",
+        "sand",
+        "silt",
+        "water"
+    ],
+    "spangram": "gowiththeflow",
+    "solved": false,
+    "theme_words_found": 3,
+    "theme_words_total": 7,
+    "candidates": 21973,
+    "truncated": true,
+    "solve_time": "0:01:00.463"
+}

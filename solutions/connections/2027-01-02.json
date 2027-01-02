@@ -1,0 +1,65 @@
+{
+    "puzzle_id": 1427,
+    "ds": "2027-01-02",
+    "words": [
+        "BUDDY",
+        "BUMBLE",
+        "MINI",
+        "COOPER",
+        "HONEY",
+        "COOKIE",
+        "CARPENTER",
+        "TIP",
+        "BABY",
+        "BOBBLE",
+        "MASON",
+        "LUTHIER",
+        "BLOW",
+        "SWEAR",
+        "JOINER",
+        "MUFF"
+    ],
+    "categories": [
+        {
+            "title": "FLUB",
+            "words": [
+                "BLOW",
+                "BOBBLE",
+                "BUMBLE",
+                "MUFF"
+            ]
+        },
+        {
+            "title": "KINDS OF JARS",
+            "words": [
+                "COOKIE",
+                "MASON",
+                "SWEAR",
+                "TIP"
+            ]
+        },
+        {
+            "title": "WOODWORKING TRADES",
+            "words": [
+                "CARPENTER",
+                "COOPER",
+                "JOINER",
+                "LUTHIER"
+            ]
+        },
+        {
+            "title": "___MOON GETAWAYS",
+            "words": [
+                "BABY",
+                "BUDDY",
+                "HONEY",
+                "MINI"
+            ]
+        }
+    ],
+    "solved": false,
+    "groups_found": 0,
+    "mistakes": 0,
+    "guesses": [],
+    "solve_time": "0:00:04.724"
+}

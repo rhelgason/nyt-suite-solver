@@ -1,0 +1,15 @@
+{
+    "puzzle_id": 2360,
+    "ds": "2027-01-02",
+    "mode": "easy",
+    "solution": "corps",
+    "guesses": [
+        "tares",
+        "doing",
+        "bumfs",
+        "corps"
+    ],
+    "num_guesses": 4,
+    "solved": true,
+    "solve_time": "0:00:01.003"
+}
